@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-11-29T11:59:39Z",
+  "checked_at": "2026-11-30T13:46:20Z",
   "source_count": 13,
   "source_successes": 13,
   "candidate_count": 1251,
-  "alive_count": 269,
-  "transmission_count": 267,
+  "alive_count": 261,
+  "transmission_count": 259,
   "webtorrent_count": 2,
   "special_network_count": 16,
-  "unreachable_count": 966,
+  "unreachable_count": 974,
   "balanced_tiers": 12,
   "balanced_endpoints": 36,
   "protocol_candidates": {
@@ -17,9 +17,9 @@
     "wss": 8
   },
   "protocol_alive": {
-    "http": 107,
-    "https": 30,
-    "udp": 130,
+    "http": 104,
+    "https": 31,
+    "udp": 124,
     "wss": 2
   },
   "sources": [
@@ -36,7 +36,7 @@
       "url": "https://newtrackon.com/api/stable",
       "network": "public",
       "licence": "Service directory",
-      "count": 55,
+      "count": 57,
       "error": null
     },
     {
@@ -44,7 +44,7 @@
       "url": "https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all.txt",
       "network": "public",
       "licence": "GPL-2.0",
-      "count": 81,
+      "count": 83,
       "error": null
     },
     {
@@ -52,7 +52,7 @@
       "url": "https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_ip.txt",
       "network": "public",
       "licence": "GPL-2.0",
-      "count": 60,
+      "count": 59,
       "error": null
     },
     {
@@ -100,7 +100,7 @@
       "url": "https://raw.githubusercontent.com/Tunglies/TrackersList/main/all.txt",
       "network": "public",
       "licence": "GPL-3.0",
-      "count": 1070,
+      "count": 1068,
       "error": null
     },
     {
