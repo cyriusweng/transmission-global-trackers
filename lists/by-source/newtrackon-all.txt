@@ -26,6 +26,7 @@ http://s1130639.ha009.t.mydomain.zone/announce
 http://s1130642.ha014.t.mydomain.zone/announce
 http://siwserver.duckdns.org:9900/announce
 http://speedtest.iperson.xyz:6969/announce
+http://static.nyap2p.com:8080/announce
 http://t.al.uy/announce
 http://taciturn-shadow.spb.ru:6969/announce
 http://torrenttracker.nwc.acsalaska.net:6969/announce
@@ -122,6 +123,7 @@ https://tracker.yggleak.top/announce
 https://tracker.yume-hatsuyuki.moe/announce
 https://tracker.zhuqiy.com/announce
 https://ttracker.just-h.party/announce
+https://tycho.sytes.net/announce
 https://wsad.run.place/announce
 udp://1c.premierzal.ru:6969/announce
 udp://6ahddutb1ucc3cp.ru:6969/announce

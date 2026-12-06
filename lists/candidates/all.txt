@@ -56,7 +56,7 @@ http://171.104.226.25:6969/announce
 http://171.104.226.31:6969/announce
 http://171.104.226.87:6969/announce
 http://177.112.215.226:6969/announce
-http://177.172.66.244:6969/announce
+http://178.162.242.56:6969/announce
 http://179.100.24.134:6969/announce
 http://180.97.219.76:8070/announce
 http://185.126.65.92:6969/announce
@@ -73,6 +73,7 @@ http://187.57.14.62:6969/announce
 http://189.0.196.51:6969/announce
 http://189.110.233.96:6969/announce
 http://190.22.34.84:1337/announce
+http://190.22.59.205:1337/announce
 http://192.3.165.191:6969/announce
 http://192.9.228.30:6699/announce
 http://193.37.214.12:6969/announce
@@ -389,6 +390,7 @@ http://siambit.org/announce.php
 http://siwserver.duckdns.org:9900/announce
 http://smurfsoft.com:6969/announce
 http://speedtest.iperson.xyz:6969/announce
+http://static.nyap2p.com:8080/announce
 http://sukebei.tracker.wf:8888/announce
 http://t.acg.rip:6699/announce
 http://t.al.uy/announce
@@ -729,6 +731,7 @@ https://tracker.feb217.tk/announce
 https://tracker.feb217.tk:8443/announce
 https://tracker.foreverpirates.co/announce
 https://tracker.gbitt.info/announce
+https://tracker.gcrenwp.top/announce
 https://tracker.guguan.us.kg/announce
 https://tracker.h3o2.me/announce
 https://tracker.imgoingto.icu/announce
@@ -800,6 +803,7 @@ https://trackme.theom.nz/announce
 https://trakx.herokuapp.com/announce
 https://ttk.pp.ua/announce
 https://ttracker.just-h.party/announce
+https://tycho.sytes.net/announce
 https://voxhost.fr/announce
 https://w.wwwww.wtf/announce
 https://wsad.run.place/announce
@@ -821,6 +825,7 @@ udp://123.245.62.58:6969/announce
 udp://135.125.106.92:6969/announce
 udp://135.125.198.235:1984/announce
 udp://135.125.236.64:6969/announce
+udp://138.186.10.167:1337/announce
 udp://143.20.154.228:42069/announce
 udp://143.20.154.229:42069/announce
 udp://144.91.88.22:6969/announce
@@ -838,7 +843,7 @@ udp://172.105.235.127:6969/announce
 udp://173.249.201.201:6969/announce
 udp://176.31.250.174:6969/announce
 udp://177.112.215.226:6969/announce
-udp://177.172.66.244:6969/announce
+udp://178.162.242.56:6969/announce
 udp://178.170.48.154:1337/announce
 udp://178.239.19.29:80/announce
 udp://184.174.97.26:6969/announce
@@ -851,6 +856,7 @@ udp://185.230.4.150:1337/announce
 udp://185.44.82.25:1337/announce
 udp://185.87.45.163:6969/announce
 udp://190.22.34.84:1337/announce
+udp://190.22.59.205:1337/announce
 udp://192.95.46.115:6969/announce
 udp://192.99.100.68:6969/announce
 udp://193.37.214.12:6969/announce
@@ -861,7 +867,6 @@ udp://1c.premierzal.ru:6969/announce
 udp://207.241.226.111:6969/announce
 udp://207.241.231.226:6969/announce
 udp://209.126.11.233:6969/announce
-udp://209.141.59.16:6969/announce
 udp://209.141.59.25:6969/announce
 udp://211.75.205.187:6969/announce
 udp://211.75.205.188:80/announce
@@ -869,6 +874,7 @@ udp://211.75.210.221:6969/announce
 udp://211.75.29.254:6969/announce
 udp://212.42.38.197:6969/announce
 udp://217.30.10.77:6969/announce
+udp://217.60.21.180:6969/announce
 udp://23.137.251.45:6969/announce
 udp://23.157.120.14:6969/announce
 udp://23.81.36.29:6969/announce
