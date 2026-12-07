@@ -1,25 +1,25 @@
 {
-  "checked_at": "2026-12-06T11:58:52Z",
+  "checked_at": "2026-12-07T13:33:07Z",
   "source_count": 13,
   "source_successes": 13,
-  "candidate_count": 1261,
-  "alive_count": 271,
-  "transmission_count": 269,
+  "candidate_count": 1258,
+  "alive_count": 274,
+  "transmission_count": 272,
   "webtorrent_count": 2,
   "special_network_count": 16,
-  "unreachable_count": 974,
+  "unreachable_count": 968,
   "balanced_tiers": 12,
   "balanced_endpoints": 36,
   "protocol_candidates": {
-    "http": 632,
+    "http": 630,
     "https": 182,
-    "udp": 439,
+    "udp": 438,
     "wss": 8
   },
   "protocol_alive": {
-    "http": 106,
-    "https": 27,
-    "udp": 136,
+    "http": 101,
+    "https": 32,
+    "udp": 139,
     "wss": 2
   },
   "sources": [
@@ -44,7 +44,7 @@
       "url": "https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all.txt",
       "network": "public",
       "licence": "GPL-2.0",
-      "count": 89,
+      "count": 90,
       "error": null
     },
     {
@@ -84,7 +84,7 @@
       "url": "https://raw.githubusercontent.com/XIU2/TrackersListCollection/master/all.txt",
       "network": "public",
       "licence": "GPL-3.0",
-      "count": 144,
+      "count": 146,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "url": "https://trackerslist.com/all.txt",
       "network": "public",
       "licence": "Source terms apply",
-      "count": 144,
+      "count": 146,
       "error": null
     },
     {
@@ -100,7 +100,7 @@
       "url": "https://raw.githubusercontent.com/Tunglies/TrackersList/main/all.txt",
       "network": "public",
       "licence": "GPL-3.0",
-      "count": 1076,
+      "count": 1079,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "url": "https://raw.githubusercontent.com/xXSalamanderXx/salamander-trackers/main/combined.txt",
       "network": "public",
       "licence": "GPL-2.0",
-      "count": 145,
+      "count": 147,
       "error": null
     },
     {
