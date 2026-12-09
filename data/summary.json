@@ -1,25 +1,25 @@
 {
-  "checked_at": "2026-12-08T14:30:43Z",
+  "checked_at": "2026-12-09T16:49:36Z",
   "source_count": 13,
   "source_successes": 13,
-  "candidate_count": 1257,
-  "alive_count": 278,
-  "transmission_count": 276,
+  "candidate_count": 1248,
+  "alive_count": 272,
+  "transmission_count": 270,
   "webtorrent_count": 2,
   "special_network_count": 16,
-  "unreachable_count": 963,
+  "unreachable_count": 960,
   "balanced_tiers": 12,
   "balanced_endpoints": 36,
   "protocol_candidates": {
-    "http": 632,
+    "http": 627,
     "https": 182,
-    "udp": 435,
+    "udp": 431,
     "wss": 8
   },
   "protocol_alive": {
-    "http": 103,
-    "https": 32,
-    "udp": 141,
+    "http": 100,
+    "https": 31,
+    "udp": 139,
     "wss": 2
   },
   "sources": [
@@ -44,7 +44,7 @@
       "url": "https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all.txt",
       "network": "public",
       "licence": "GPL-2.0",
-      "count": 91,
+      "count": 92,
       "error": null
     },
     {
