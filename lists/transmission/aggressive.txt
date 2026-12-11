@@ -28,21 +28,21 @@ udp://tracker2.dler.org:80/announce
 
 udp://tracker.dler.org:6969/announce
 
-udp://kolankoalastree.newtrackon.co.nz:1337/announce
-
 udp://tracker.cn.nyaa.net:6969/announce
+
+udp://kolankoalastree.newtrackon.co.nz:1337/announce
 
 udp://tracker.ducks.party:1984/announce
 
 udp://tracker.wildkat.net:6969/announce
 
-udp://tracker.corpscorp.online:80/announce
-
 udp://martin-gebhardt.eu:25/announce
 
-udp://tracker.ilibr.org:6969/announce
+udp://tracker.corpscorp.online:80/announce
 
 udp://tracker.opentrackr.com:6969/announce
+
+udp://tracker.ilibr.org:6969/announce
 
 udp://tracker.peerfect.org:6969/announce
 
@@ -50,11 +50,11 @@ udp://tracker.okade.pro:1337/announce
 
 udp://tr4ck3r.duckdns.org:6969/announce
 
+https://004430.xyz/announce
+
 udp://tracker.nyaa.net:6969/announce
 
 udp://tracker.torrents.observer:80/announce
-
-https://004430.xyz/announce
 
 https://t.213891.xyz/announce
 
@@ -64,17 +64,17 @@ udp://t.overflow.biz:6969/announce
 
 udp://tracker.bittor.pw:1337/announce
 
-udp://discover.curiousfacts.blog:6969/announce
+http://tracker.renfei.net:8080/announce
 
-https://1337.abcvg.info/announce
+udp://discover.curiousfacts.blog:6969/announce
 
 udp://announce.augrains.com:6969/announce
 
-http://tracker.renfei.net:8080/announce
-
-udp://stairs.lat:6969/announce
+https://1337.abcvg.info/announce
 
 udp://torrent.tracker.durukanbal.com:6969/announce
+
+udp://stairs.lat:6969/announce
 
 http://bt2.archive.org:6969/announce
 
@@ -84,11 +84,11 @@ udp://tracker.transfur.org:6969/announce
 
 udp://tracker.playground.ru:6969/announce
 
-http://tracker.dhitechnical.com:6969/announce
-
 http://bt1.archive.org:6969/announce
 
 udp://explodie.org:6969/announce
+
+http://tracker.dhitechnical.com:6969/announce
 
 udp://t1.itrus.su:1212/announce
 
@@ -96,11 +96,11 @@ https://tr.nyacat.pw/announce
 
 udp://tracker.willy.pro:6969/announce
 
-https://1.tracker.eu.org/announce
-
 udp://tracker.bunk.im:6969/announce
 
 udp://tracker.alt.cx:6969/announce
+
+https://1.tracker.eu.org/announce
 
 udp://tracker.startwork.cv:1337/announce
 
@@ -116,4 +116,4 @@ udp://seedpeer.net:6969/announce
 
 https://tracker.qingwapt.org/announce
 
-http://tracker.zhuqiy.dgj055.icu/announce
+https://tracker.augrains.com/announce

@@ -1,18 +1,18 @@
 udp://evan.im:6969/announce
 udp://open.demonii.com:1337/announce
-udp://tracker.corpscorp.online:80/announce
+udp://martin-gebhardt.eu:25/announce
 
 udp://tracker.qu.ax:6969/announce
 udp://tracker.opentrackr.org:1337/announce
-udp://martin-gebhardt.eu:25/announce
+udp://tracker.corpscorp.online:80/announce
 
 udp://open.stealth.si:80/announce
 udp://ns575949.ip-51-222-82.net:6969/announce
-udp://tracker.ilibr.org:6969/announce
+udp://tracker.opentrackr.com:6969/announce
 
 udp://retracker01-msk-virt.corbina.net:80/announce
 udp://v2.iperson.xyz:6969/announce
-udp://tracker.opentrackr.com:6969/announce
+udp://tracker.ilibr.org:6969/announce
 
 udp://tracker-udp.gbitt.info:80/announce
 udp://tracker.evergarden.uk:1914/announce
@@ -31,11 +31,11 @@ udp://tracker.dler.org:6969/announce
 udp://tracker.nyaa.net:6969/announce
 
 https://t.213891.xyz/announce
-udp://kolankoalastree.newtrackon.co.nz:1337/announce
+udp://tracker.cn.nyaa.net:6969/announce
 udp://tracker.torrents.observer:80/announce
 
 https://1337.abcvg.info/announce
-udp://tracker.cn.nyaa.net:6969/announce
+udp://kolankoalastree.newtrackon.co.nz:1337/announce
 udp://open.ftorrent.com:443/announce
 
 http://tracker.renfei.net:8080/announce
