@@ -9,4 +9,4 @@ https://t.213891.xyz/announce
 https://004430.xyz/announce
 https://1337.abcvg.info/announce
 http://tracker.renfei.net:8080/announce
-http://tracker.dhitechnical.com:6969/announce
+http://bt2.archive.org:6969/announce
