@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-15T23:12:44Z",
+  "checked_at": "2026-12-16T14:27:07Z",
   "source_count": 13,
   "source_successes": 13,
   "candidate_count": 1260,
-  "alive_count": 281,
-  "transmission_count": 279,
+  "alive_count": 277,
+  "transmission_count": 275,
   "webtorrent_count": 2,
   "special_network_count": 16,
-  "unreachable_count": 963,
+  "unreachable_count": 967,
   "balanced_tiers": 12,
   "balanced_endpoints": 36,
   "protocol_candidates": {
@@ -17,8 +17,8 @@
     "wss": 8
   },
   "protocol_alive": {
-    "http": 103,
-    "https": 33,
+    "http": 102,
+    "https": 30,
     "udp": 143,
     "wss": 2
   },
@@ -84,7 +84,7 @@
       "url": "https://raw.githubusercontent.com/XIU2/TrackersListCollection/master/all.txt",
       "network": "public",
       "licence": "GPL-3.0",
-      "count": 144,
+      "count": 142,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "url": "https://trackerslist.com/all.txt",
       "network": "public",
       "licence": "Source terms apply",
-      "count": 144,
+      "count": 142,
       "error": null
     },
     {
