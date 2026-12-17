@@ -1,6 +1,5 @@
 http://00.mercax.com:443/announce
 http://00.xxtor.com:443/announce
-http://0123456789nonexistent.com/announce
 http://0d.kebhana.mx:443/announce
 http://104.143.10.186:8000/announce
 http://104.244.77.14:1337/announce
@@ -65,6 +64,7 @@ http://185.70.187.79:6969/announce
 http://187.57.14.62:6969/announce
 http://189.0.196.51:6969/announce
 http://189.110.233.96:6969/announce
+http://190.22.53.145:1337/announce
 http://192.3.165.191:6969/announce
 http://192.9.228.30:6699/announce
 http://193.37.214.12:6969/announce
@@ -85,6 +85,7 @@ http://217.30.10.18:6969/announce
 http://217.30.10.77:6969/announce
 http://220.130.15.27:6969/announce
 http://220.130.15.30:6969/announce
+http://34.66.57.33:1337/announce
 http://34.89.30.59/announce
 http://34.89.30.59:2710/announce
 http://34.94.213.23/announce
@@ -206,7 +207,6 @@ http://bt.dl1234.com/announce
 http://bt.endpot.com/announce
 http://bt.ktkj.com:8080/announce
 http://bt.okmp3.ru:2710/announce
-http://bt.poletracker.org:2710/announce
 http://bt.publicvm.com:8080/announce
 http://bt.rghost.net/announce
 http://bt1.letpo.com/announce
@@ -218,7 +218,6 @@ http://btx.anifilm.tv/announce.php
 http://bughome.de:2832/announce
 http://buny.uk:6969/announce
 http://bvarf.tracker.sh:2086/announce
-http://bz.tracker.bz/announce
 http://canardscitrons.nohost.me:6969/announce
 http://carbon-bonsai-621.appspot.com/announce
 http://ch3oh.ru:6969/announce
@@ -244,7 +243,6 @@ http://ftp.pet:7777/announce
 http://ftp.pet:999/announce
 http://fxtt.ru/announce
 http://grifon.info/announce
-http://h4.trakx.nibba.trade/announce
 http://highteahop.top:6960/announce
 http://home.kray.pw:6969/announce
 http://home.yxgz.club:6969/announce
@@ -305,6 +303,7 @@ http://private.minimafia.nl:443/announce
 http://proaudiotorrents.org/announce.php
 http://region.nl1.privex.cc:6969/announce
 http://reisub.nsupdate.info:6969/announce
+http://retracker.joxnet.ru/announce
 http://retracker.ohys.net/announce
 http://retracker.spark-rostov.ru/announce
 http://rfc5746.mywaifu.best:6969/announce
@@ -315,7 +314,6 @@ http://s1130638.ha016.t.mydomain.zone/announce
 http://s1130639.ha009.t.mydomain.zone/announce
 http://s1130642.ha014.t.mydomain.zone/announce
 http://secure.pow7.com/announce
-http://seeders-paradise.org/announce
 http://servandroidkino.ru/announce
 http://share.camoe.cn80/announce
 http://share.camoe.cn:8080/announce
@@ -342,7 +340,6 @@ http://tk2.greedland.net/announce
 http://torrent-team.net/announce.php
 http://torrent-tracker.ru/announce.php
 http://torrent.nwps.ws/announce
-http://torrent.ubuntu.com:6969/announce
 http://torrent.unix-ag.uni-kl.de/announce
 http://torrents.hikarinokiseki.com:6969/announce
 http://torrents.linuxmint.com/announce.php
@@ -382,7 +379,6 @@ http://tracker.corpscorp.online/announce
 http://tracker.ddunlimited.net:6969/announce
 http://tracker.digital-alpha-world.de:6969/announce
 http://tracker.dm258.cn:7070/announce
-http://tracker.dmcomic.org:2710/announce
 http://tracker.dmhy.org00/announce
 http://tracker.dutchtracking.nl/announce
 http://tracker.electro-torrent.pl/announce
@@ -407,7 +403,6 @@ http://tracker.ipv6tracker.org/announce
 http://tracker.ipv6tracker.ru/announce
 http://tracker.iro.moe/announce
 http://tracker.istole.it/announce
-http://tracker.kali.org:6969/announce
 http://tracker.lelux.fi/announce
 http://tracker.letpo.com/announce
 http://tracker.lintk.me:2710/announce
@@ -456,6 +451,7 @@ http://tracker.xfapi.top:6868/announce
 http://tracker.xfapi.top:7070/announce
 http://tracker.xfapi.top:9999/announce
 http://tracker.xiaoduola.xyz:6969/announce
+http://tracker.xn--djrq4gl4hvoi.top/announce
 http://tracker.ygsub.com:6969/announce
 http://tracker.yoshi210.com:6969/announce
 http://tracker.yuelili.com/announce
@@ -514,7 +510,6 @@ http://www.yqzuji.com/announce
 http://www.zone-torrent.net/announce.php
 http://ydlkccp.dscloud.me:6969/announce
 https://021912.xyz/announce
-https://1337.abcvg.info/announce
 https://337hhh.xyz/announce
 https://aaa.army:8866/announce
 https://abir0dev.github.io/announce
@@ -559,7 +554,6 @@ https://t1.tokhmi.xyz/announce
 https://threads.canofsocks.com/announce
 https://tk.mabo.ltd/announce
 https://torrent-tracker.hama3.net/announce
-https://torrent.ubuntu.com/announce
 https://torrents.linuxmint.com/announce.php
 https://torrents.tmtime.dev/announce
 https://tp.m-team.cc/announce.php
@@ -577,7 +571,6 @@ https://tr.ready4.icu/announce
 https://tr.zukizuki.org/announce
 https://tracker-zhuqiy.xn--1r3au8b.space/announce
 https://tracker.4.babico.name.tr/announce
-https://tracker.adgk.net/announce
 https://tracker.alaskantf.com/announce
 https://tracker.baka.ink/announce
 https://tracker.bangumi.zip/announce
@@ -658,7 +651,6 @@ https://trackme.theom.nz/announce
 https://trakx.herokuapp.com/announce
 https://ttk.pp.ua/announce
 https://ttracker.just-h.party/announce
-https://tycho.sytes.net/announce
 https://voxhost.fr/announce
 https://wsad.run.place/announce
 https://www.peckservers.com:9443/announce
@@ -690,6 +682,7 @@ udp://185.181.60.155:80/announce
 udp://185.181.60.67:80/announce
 udp://185.230.4.150:1337/announce
 udp://185.44.82.25:1337/announce
+udp://190.22.53.145:1337/announce
 udp://192.95.46.115:6969/announce
 udp://193.37.214.12:6969/announce
 udp://194.38.21.77:6969/announce
@@ -700,6 +693,7 @@ udp://207.241.231.226:6969/announce
 udp://209.126.11.233:6969/announce
 udp://211.75.29.254:6969/announce
 udp://217.30.10.77:6969/announce
+udp://221.153.216.56:8081/announce
 udp://23.137.251.45:6969/announce
 udp://37.187.111.136:6969/announce
 udp://37.187.95.112:6969/announce
@@ -714,6 +708,7 @@ udp://51.15.3.74:6969/announce
 udp://51.158.144.42:6969/announce
 udp://51.159.54.68:6666/announce
 udp://51.68.174.87:6969/announce
+udp://52.58.128.163:6969/announce
 udp://6.pocketnet.app:6969/announce
 udp://6ahddutb1ucc3cp.ru:6969/announce
 udp://82.65.115.10:6969/announce
@@ -739,8 +734,10 @@ udp://aarsen.me:6969/announce
 udp://acxx.de:6969/announce
 udp://admin.videoenpoche.info:6969/announce
 udp://aegir.sexy:6969/announce
+udp://anime-tracker.aruku.kro.kr:8081/announce
 udp://anna.bt.bontal.net:6969/announce
 udp://app.icon256.com:8000/announce
+udp://archive.torrentonline.cc:42069/announce
 udp://astrr.ru:6969/announce
 udp://bananas.space:6969/announce
 udp://bandito.byterunner.io:6969/announce
@@ -768,15 +765,14 @@ udp://d40969.acod.regrucolo.ru:6969/announce
 udp://devops.gay:6969/announce
 udp://download.nerocloud.me:6969/announce
 udp://ds32244.seedhost.eu:6969/announce
-udp://edgev.duckdns.org:6969/announce
 udp://elementsbrowser.com:6969/announce
 udp://epider.me:6969/announce
-udp://explodie.org:6969/announce
 udp://f1sh.de:6969/announce
 udp://fe.dealclub.de:6969/announce
 udp://fh2.cmp-gaming.com:6969/announce
 udp://free.publictracker.xyz:6969/announce
 udp://freedom.1776.ga:6969/announce
+udp://hidden.torrentonline.cc:42069/announce
 udp://htz3.noho.st:6969/announce
 udp://hz.is:1337/announce
 udp://ibksturm.synology.me:6969/announce
@@ -859,7 +855,6 @@ udp://tracker-de-2.cutie.dating:1337/announce
 udp://tracker.0x.tf:6969/announce
 udp://tracker.0x7c0.com:6969/announce
 udp://tracker.1h.is:1337/announce
-udp://tracker.23794.top:6969/announce
 udp://tracker.4.babico.name.tr:3131/announce
 udp://tracker.6.babico.name.tr:6969/announce
 udp://tracker.alt.cx:6969/announce
@@ -882,11 +877,9 @@ udp://tracker.ddunlimited.net:6969/announce
 udp://tracker.dorcus.digital:1337/announce
 udp://tracker.ex.ua:80/announce
 udp://tracker.farted.net:6969/announce
-udp://tracker.filemail.com:6969/announce
 udp://tracker.govt.hu:6969/announce
 udp://tracker.hismz.cn:6969/announce
 udp://tracker.huadongblower.xyz:8080/announce
-udp://tracker.internetwarriors.net:1337/announce
 udp://tracker.iperson.xyz:6969/announce
 udp://tracker.istole.it:80/announce
 udp://tracker.k.vu:6969/announce
@@ -899,7 +892,6 @@ udp://tracker.openbittorrent.com:6969/announce
 udp://tracker.openbittorrent.com:80/announce
 udp://tracker.openbtba.com:6969/announce
 udp://tracker.opentorrent.top:6969/announce
-udp://tracker.plx.im:6969/announce
 udp://tracker.pomf.se:80/announce
 udp://tracker.ptrmc.net:6969/announce
 udp://tracker.publictracker.xyz:6969/announce

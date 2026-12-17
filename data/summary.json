@@ -1,25 +1,25 @@
 {
-  "checked_at": "2026-12-16T14:27:07Z",
+  "checked_at": "2026-12-17T09:55:35Z",
   "source_count": 13,
   "source_successes": 13,
-  "candidate_count": 1260,
-  "alive_count": 277,
-  "transmission_count": 275,
+  "candidate_count": 1261,
+  "alive_count": 286,
+  "transmission_count": 284,
   "webtorrent_count": 2,
   "special_network_count": 16,
-  "unreachable_count": 967,
+  "unreachable_count": 959,
   "balanced_tiers": 12,
   "balanced_endpoints": 36,
   "protocol_candidates": {
-    "http": 629,
+    "http": 631,
     "https": 183,
-    "udp": 440,
+    "udp": 439,
     "wss": 8
   },
   "protocol_alive": {
-    "http": 102,
-    "https": 30,
-    "udp": 143,
+    "http": 108,
+    "https": 34,
+    "udp": 142,
     "wss": 2
   },
   "sources": [
@@ -44,7 +44,7 @@
       "url": "https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all.txt",
       "network": "public",
       "licence": "GPL-2.0",
-      "count": 93,
+      "count": 96,
       "error": null
     },
     {
@@ -52,7 +52,7 @@
       "url": "https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_ip.txt",
       "network": "public",
       "licence": "GPL-2.0",
-      "count": 65,
+      "count": 68,
       "error": null
     },
     {
@@ -84,7 +84,7 @@
       "url": "https://raw.githubusercontent.com/XIU2/TrackersListCollection/master/all.txt",
       "network": "public",
       "licence": "GPL-3.0",
-      "count": 142,
+      "count": 147,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "url": "https://trackerslist.com/all.txt",
       "network": "public",
       "licence": "Source terms apply",
-      "count": 142,
+      "count": 147,
       "error": null
     },
     {
@@ -100,7 +100,7 @@
       "url": "https://raw.githubusercontent.com/Tunglies/TrackersList/main/all.txt",
       "network": "public",
       "licence": "GPL-3.0",
-      "count": 1086,
+      "count": 1083,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "url": "https://raw.githubusercontent.com/xXSalamanderXx/salamander-trackers/main/combined.txt",
       "network": "public",
       "licence": "GPL-2.0",
-      "count": 144,
+      "count": 149,
       "error": null
     },
     {
