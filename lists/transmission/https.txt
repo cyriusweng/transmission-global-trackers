@@ -1,14 +1,12 @@
 https://tracker.foreverpirates.co/announce
 https://t.213891.xyz/announce
-https://004430.xyz/announce
 https://tracker.7471.top/announce
 https://1337.abcvg.info/announce
 https://tracker.pmman.tech/announce
-https://tracker.nekomi.cn/announce
-https://1.tracker.eu.org/announce
 https://tracker.qingwapt.org/announce
 https://tracker.augrains.com/announce
 https://tracker.yume-hatsuyuki.moe/announce
+https://1.tracker.eu.org/announce
 https://open.ftorrent.com/announce
 https://tracker.zhuqiy.com/announce
 https://tracker.monikadesign.uk/announce/63ea34cb9815cd28d63fc75b2f2c5a56
@@ -28,4 +26,3 @@ https://tracker.kitaujisub.site/announce.php?authkey=213|10003|j46n2q
 https://tracker.kitaujisub.site/announce.php?authkey=215|10003|j46n2q
 https://w.wwwww.wtf/announce
 https://t.zerg.pw/announce
-https://edgev.duckdns.org/announce
