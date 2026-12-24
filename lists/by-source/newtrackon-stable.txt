@@ -15,6 +15,7 @@ https://t.213891.xyz/announce
 https://tracker.7471.top/announce
 https://tracker.augrains.com/announce
 https://tracker.foreverpirates.co/announce
+https://tracker.jdx3.org/announce
 https://tracker.pmman.tech/announce
 https://tracker.qingwapt.org/announce
 https://tracker.vectahosting.eu/announce
@@ -47,6 +48,7 @@ udp://tracker.dler.com:6969/announce
 udp://tracker.ducks.party:1984/announce
 udp://tracker.evergarden.uk:1914/announce
 udp://tracker.fastpeer.top:6969/announce
+udp://tracker.gmi.gd:6969/announce
 udp://tracker.ilibr.org:6969/announce
 udp://tracker.ixuexi.click:6969/announce
 udp://tracker.nyaa.net:6969/announce
